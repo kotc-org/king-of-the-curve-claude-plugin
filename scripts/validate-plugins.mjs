@@ -63,7 +63,7 @@ const SECRET_PATTERNS = [
 
 const errors = [];
 const fail = (msg) => errors.push(msg);
-const rel = (p) => relative(ROOT, p) || p;
+const rel = (p) => (relative(ROOT, p) || p).replaceAll("\\", "/");
 const abs = (p) => join(ROOT, p);
 
 function walk(dir, out = []) {
