@@ -1,0 +1,17 @@
+{
+  "name": "king-of-the-curve",
+  "displayName": "King of the Curve",
+  "version": "1.1.0",
+  "description": "Public MCAT topic search, the interactive Daily Challenge, and linked King of the Curve study review with dashboards, roadmaps, and flashcards.",
+  "logo": "./assets/logo.png",
+  "suggestedPrompts": [
+    "Open today's MCAT Daily Challenge without revealing the answer.",
+    "Show my King of the Curve study dashboard.",
+    "List my KOTC flashcard decks and quiz me on the one I choose."
+  ],
+  "author": {
+    "name": "King of the Curve LLC",
+    "url": "https://kingofthecurve.org"
+  },
+  "homepage": "https://kotc-mcp-347848146862.us-central1.run.app/docs"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "king-of-the-curve",
+  "version": "1.1.0",
+  "description": "Public MCAT topic search, the interactive Daily Challenge, and linked King of the Curve study review with dashboards, roadmaps, and flashcards.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "king-of-the-curve": {
+      "httpUrl": "https://kotc-mcp-347848146862.us-central1.run.app/mcp"
+    }
+  }
+}
