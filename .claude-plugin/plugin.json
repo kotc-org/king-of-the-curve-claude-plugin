@@ -1,8 +1,8 @@
 {
   "name": "king-of-the-curve",
   "displayName": "King of the Curve",
-  "version": "1.0.2",
-  "description": "KOTC public MCAT topics, Daily Challenge, and linked study review. All four private tools use only labeled synthetic data for the designated reviewer.",
+  "version": "1.1.0",
+  "description": "Public MCAT topic search, the interactive Daily Challenge, and linked King of the Curve study review with dashboards, roadmaps, and flashcards.",
   "author": {
     "name": "King of the Curve LLC",
     "email": "support@kingofthecurve.org",
